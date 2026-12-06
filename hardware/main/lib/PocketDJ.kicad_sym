@@ -1,0 +1,1432 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator kicad_symbol_editor)
+  (symbol "UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4"
+    (pin_numbers
+      (hide yes)
+    )
+    (pin_names
+      (offset 1.016)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (jumper_pin_groups ("10" "16") ("11" "14") ("12" "15"))
+    (property "Reference" "U"
+      (at -15.24 18.542 0)
+      (effects
+        (font
+          (size 1.143 1.143)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Value" "UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4"
+      (at -15.24 -17.78 0)
+      (effects
+        (font
+          (size 1.143 1.143)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Footprint" "UIAP-Devices:UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4"
+      (at 0.762 3.81 0)
+      (effects
+        (font
+          (size 0.508 0.508)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.uiap.jp/en/uiapduino/pro-micro/ch32v003/v1dot4"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Specifications: Pins 7, 8, and 9 are present on both sides., Version: 1.0.0, 2025/06/19, Design: Yuuki Umeta, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "ki_keywords" "UIAPduino Pro Micro CH32V003 V1.4"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "ki_fp_filters" "UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4_0_1"
+      (rectangle
+        (start -15.24 17.78)
+        (end 15.24 -15.24)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4_1_0"
+      (polyline
+        (pts
+          (xy -3.81 -12.7)
+          (xy -4.572 -12.7)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -2.794 -10.16)
+          (xy 2.794 -10.16)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -1.27 -7.62)
+          (xy -3.81 -7.62)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 1.27 -5.08)
+          (xy -1.27 -7.62)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 1.27 -7.62)
+          (xy -3.81 -12.7)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 3.81 -5.08)
+          (xy 1.27 -5.08)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 4.572 -7.62)
+          (xy 1.27 -7.62)
+        )
+        (stroke
+          (width 0)
+          (type solid)
+        )
+        (fill
+          (type none)
+        )
+      )
+    )
+    (symbol "UIAPDUINO-PRO-MICRO-CH32V003-V1DOT4_1_1"
+      (pin bidirectional line
+        (at -17.78 15.24 0)
+        (length 2.54)
+        (name "15/A5(TX)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 12.7 0)
+        (length 2.54)
+        (name "16/A6(RX)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -17.78 10.16 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -17.78 7.62 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 5.08 0)
+        (length 2.54)
+        (name "->3(SDA)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 2.54 0)
+        (length 2.54)
+        (name "->4(SCL)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 0 0)
+        (length 2.54)
+        (name "*2"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 -2.54 0)
+        (length 2.54)
+        (name "*5"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 -5.08 0)
+        (length 2.54)
+        (name "11"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "9"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 -7.62 0)
+        (length 2.54)
+        (name "->7(SCK)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "10"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 -10.16 0)
+        (length 2.54)
+        (name "->8(MOSI)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "11"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at -17.78 -12.7 0)
+        (length 2.54)
+        (name "9(MISO)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "12"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin power_out line
+        (at 17.78 15.24 180)
+        (length 2.54)
+        (name "5V"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "24"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 17.78 12.7 180)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "23"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 10.16 180)
+        (length 2.54)
+        (name "~{RESET}"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "22"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 17.78 7.62 180)
+        (length 2.54)
+        (name "3V3"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "21"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 5.08 180)
+        (length 2.54)
+        (name "12/A3"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "20"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 2.54 180)
+        (length 2.54)
+        (name "*6/A2(SS)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "19"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 0 180)
+        (length 2.54)
+        (name "0/A1"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "18"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 -2.54 180)
+        (length 2.54)
+        (name "1/A0"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "17"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 -5.08 180)
+        (length 2.54)
+        (name "->7(SCK)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "16"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 -7.62 180)
+        (length 2.54)
+        (name "9(MISO)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "15"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 -10.16 180)
+        (length 2.54)
+        (name "->8(MOSI)"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "14"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+      (pin bidirectional line
+        (at 17.78 -12.7 180)
+        (length 2.54)
+        (name "10"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+        (number "13"
+          (effects
+            (font
+              (size 1.016 1.016)
+            )
+          )
+        )
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "Jog_EC12E24104A6"
+    (pin_names
+      (offset 0.5)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "ENC"
+      (at 0 10.08 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Jog_EC12E24104A6"
+      (at 0 -10.08 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Alps EC12E24104A6, soldered case lugs grounded"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Jog_EC12E24104A6_0_1"
+      (rectangle
+        (start -7.62 -7.08)
+        (end 7.62 7.08)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Jog_EC12E24104A6_1_1"
+      (pin passive line
+        (at -12.7 5.08 0)
+        (length 5.08)
+        (name "A"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "A"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 2.54 0)
+        (length 5.08)
+        (name "COM"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "C"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 0.0 0)
+        (length 5.08)
+        (name "B"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "B"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -2.54 0)
+        (length 5.08)
+        (name "CASE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "MP1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -5.08 0)
+        (length 5.08)
+        (name "CASE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "MP2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Library_EC12PLBR"
+    (pin_names
+      (offset 0.5)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "ENC"
+      (at 0 15.16 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Library_EC12PLBR"
+      (at 0 -15.16 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Top-Up EC12PLBRSDVF, common cathode also switch common"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Library_EC12PLBR_0_1"
+      (rectangle
+        (start -7.62 -12.16)
+        (end 7.62 12.16)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Library_EC12PLBR_1_1"
+      (pin passive line
+        (at -12.7 10.16 0)
+        (length 5.08)
+        (name "A"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "A"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 7.62 0)
+        (length 5.08)
+        (name "COM"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "C"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 5.08 0)
+        (length 5.08)
+        (name "B"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "B"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 2.54 0)
+        (length 5.08)
+        (name "LED_K / SW_COM"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 0.0 0)
+        (length 5.08)
+        (name "BLUE_A"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -2.539999999999999 0)
+        (length 5.08)
+        (name "RED_A (unused)"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -5.08 0)
+        (length 5.08)
+        (name "PUSH"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -7.620000000000001 0)
+        (length 5.08)
+        (name "CASE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "MP1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -10.16 0)
+        (length 5.08)
+        (name "CASE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "MP2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Tact_DTS63"
+    (pin_names
+      (offset 0.5)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (jumper_pin_groups ("1" "2") ("3" "4"))
+    (property "Reference" "SW"
+      (at 0 9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Tact_DTS63"
+      (at 0 -9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Cosland DTS-63, top row common / bottom row common"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Tact_DTS63_0_1"
+      (rectangle
+        (start -7.62 -6)
+        (end 7.62 6)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Tact_DTS63_1_1"
+      (pin passive line
+        (at -12.7 3.81 0)
+        (length 5.08)
+        (name "T1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 1.27 0)
+        (length 5.08)
+        (name "T2 = T1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -1.27 0)
+        (length 5.08)
+        (name "T3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -3.81 0)
+        (length 5.08)
+        (name "T4 = T3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Fader_RS30111"
+    (pin_names
+      (offset 0.5)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "RV"
+      (at 0 9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Fader_RS30111"
+      (at 0 -9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "RS30111 30mm B20k; family drawing, exact SKU pending physical check"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Fader_RS30111_0_1"
+      (rectangle
+        (start -7.62 -6)
+        (end 7.62 6)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Fader_RS30111_1_1"
+      (pin passive line
+        (at -12.7 2.54 0)
+        (length 5.08)
+        (name "END_LEFT"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 0.0 0)
+        (length 5.08)
+        (name "WIPER"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -2.54 0)
+        (length 5.08)
+        (name "END_RIGHT"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "R499"
+    (pin_names
+      (offset 0.5)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "R"
+      (at 0 9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "R499"
+      (at 0 -9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "499 ohm 2W RPS2512F499R"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "R499_0_1"
+      (rectangle
+        (start -2.54 -6)
+        (end 2.54 6)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "R499_1_1"
+      (pin passive line
+        (at -7.62 1.27 0)
+        (length 5.08)
+        (name "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -7.62 -1.27 0)
+        (length 5.08)
+        (name "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+
+
+  (symbol "Mount"
+    (pin_names
+      (offset 0.5)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "H"
+      (at 0 9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Mount"
+      (at 0 -9 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "M3 NPTH, 3.2mm drill; mechanical only"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Mount_0_1"
+      (rectangle
+        (start -2.54 -6)
+        (end 2.54 6)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Mount_1_1")
+  )
+)

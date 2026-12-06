@@ -1,0 +1,10 @@
+(version 1)
+(rule "M3 no other pads"
+  (condition "A.Type == 'Pad' && (A.intersectsArea('M3_H1') || A.intersectsArea('M3_H2') || A.intersectsArea('M3_H3') || A.intersectsArea('M3_H4')) && !A.memberOfFootprint('H1') && !A.memberOfFootprint('H2') && !A.memberOfFootprint('H3') && !A.memberOfFootprint('H4')")
+  (constraint disallow pad))
+(rule "M3 no other components"
+  (condition "A.Type == 'Footprint' && (A.intersectsArea('M3_H1') || A.intersectsArea('M3_H2') || A.intersectsArea('M3_H3') || A.intersectsArea('M3_H4')) && A.Reference != 'H1' && A.Reference != 'H2' && A.Reference != 'H3' && A.Reference != 'H4'")
+  (constraint disallow footprint))
+(rule "MCU H5 no other pads"
+  (condition "A.Type == 'Pad' && A.intersectsArea('MCU_H5') && !A.memberOfFootprint('H5')")
+  (constraint disallow pad))

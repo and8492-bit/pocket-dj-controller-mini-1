@@ -1,0 +1,13 @@
+{
+  "version": "1.1",
+  "compiler": "riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC arm64) 14.2.0",
+  "rv003usb_commit": "5524a833c656a6007fca9f6c947fd49ddcc16eb6",
+  "ch32fun_commit": "1e4887e11d4bfa739ed5604524b69f5be9f9275b",
+  "flash_bytes": 5272,
+  "static_RAM_bytes": 852,
+  "target": "PDC mini 1 / PCB v1.2 (v1.1 GPIO)",
+  "firmware_source_revision": "bc2fa7b9dcdb4f8d3bb619bfde1e8e88c41f8b12",
+  "artifact_sha256": {
+    "pdc-mini-1-v1.1.bin": "8af1d913ba15bdc11f034c4072bac2489276e4be73f77e5ee68b74985c9b26b0"
+  }
+}

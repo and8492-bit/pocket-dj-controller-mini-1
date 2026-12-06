@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "PocketDJ") (type "KiCad") (uri "${KIPRJMOD}/lib/PocketDJ.pretty") (options "") (descr "Project-local parts and official UIAP SMD footprint")))

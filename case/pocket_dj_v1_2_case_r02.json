@@ -1,0 +1,13 @@
+{
+  "fileFormatVersion": "1",
+  "parameterSets": {
+    "組立確認 CASE-2": {"part": "assembly", "show_case": "true", "show_panel": "true", "show_panel_silk": "true", "show_knobs": "true"},
+    "シルク配置確認・ケースなし": {"part": "assembly", "show_case": "false", "show_panel": "true", "show_panel_silk": "true", "show_knobs": "false"},
+    "印刷用 裸ケース": {"part": "base"},
+    "延長ボタン1個": {"part": "button"},
+    "延長ボタン6個": {"part": "buttons"},
+    "USB目隠し拡大": {"part": "usb_detail", "show_panel": "false", "show_knobs": "false"},
+    "四隅固定部の断面": {"part": "fastener_detail"},
+    "基板の挿入途中": {"part": "insertion", "insertion_progress": "0.72", "show_panel": "false", "show_knobs": "false"}
+  }
+}

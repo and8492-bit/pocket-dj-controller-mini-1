@@ -1,0 +1,4 @@
+(version 1)
+(rule "Mechanical panel no routing"
+  (condition "A.Layer == 'F.Cu' || A.Layer == 'B.Cu'")
+  (constraint disallow track via zone))
